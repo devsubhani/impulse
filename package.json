@@ -3,8 +3,8 @@
   "version": "0.0.2",
   "main": "lib/index.js",
   "scripts": {
-    "build": "browserify lib/index.js -s impulse > dist/impulse.js",
-    "build-min": "ccjs dist/impulse.js --compilation_level=SIMPLE_OPTIMIZATIONS > dist/impulse.min.js"
+    "build": "node init && browserify lib/index.js -s impulse > dist/impulse.js",
+    "build-min": "node init && ccjs dist/impulse.js --compilation_level=SIMPLE_OPTIMIZATIONS > dist/impulse.min.js"
   },
   "engines": {
     "node": ">=0.10.0"
