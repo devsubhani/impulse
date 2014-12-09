@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "main": "lib/index.js",
   "scripts": {
-    "build": "browserify lib/index.js -s Impulse > impulse.js",
-    "build-min": "ccjs impulse.js --compilation_level=SIMPLE_OPTIMIZATIONS --language_in=ECMASCRIPT5 > impulse.min.js"
+    "build": "node init && browserify lib/index.js -s Impulse > impulse.js",
+    "build-min": "node init && ccjs impulse.js --compilation_level=SIMPLE_OPTIMIZATIONS --language_in=ECMASCRIPT5 > impulse.min.js"
   },
   "engines": {
     "node": ">=0.10.0"
